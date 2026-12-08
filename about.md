@@ -29,11 +29,4 @@ See my [CV](/cv/) for experience, education, skills, and certifications, and [Pu
 - Predictive modeling and ML systems in production
 - Recommender systems, information retrieval, and NLP
 
-## Connect with Me
-
-I'm interested in collaborating on challenging ML problems, sharing knowledge through technical writing, and contributing to open-source projects. Feel free to reach out via [email](mailto:id.dindanovitasari@gmail.com), [LinkedIn](https://www.linkedin.com/in/dindanovitasari), [GitHub](https://github.com/dindanovitasari), or [Google Scholar](https://scholar.google.com/citations?user=C_ob-6gAAAAJ).
-
-**Other profiles:**
-[Medium](https://medium.com/@dindanovitasari) · [DataCamp](https://www.datacamp.com/profile/dindanovitasari) · [ORCID](https://orcid.org/0000-0002-4813-7028) · [ResearchGate](https://www.researchgate.net/profile/Dinda_Novitasari) · [HackerRank](https://www.hackerrank.com/dindanovitasari) · [LeetCode](https://leetcode.com/dindanovitasari/)
-
-
+**Also on:** [DataCamp](https://www.datacamp.com/profile/dindanovitasari) · [HackerRank](https://www.hackerrank.com/dindanovitasari) · [LeetCode](https://leetcode.com/dindanovitasari/)
