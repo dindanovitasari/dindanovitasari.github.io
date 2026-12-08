@@ -45,7 +45,7 @@
         - GPA 3.88/4.00
         - "Thesis: The Role of Comprehensive Income and Accrual in Predicting Bankruptcy"
         - "Advisor: Prof. Deron Liang"
-        - "Focus: Machine learning, data mining, statistical methods"
+        - "Key courses: Machine Learning (96/100), Data Mining on Biological Data (91/100), Introduction to Data Science (90/100), Intelligent Surveillance (84/100)"
 
     - title: B.S. Informatics
       institution: Brawijaya University, Indonesia
@@ -53,7 +53,7 @@
       description:
         - GPA 3.56/4.00
         - "Thesis: Optimization of Support Vector Regression with Particle Swarm Optimization for Software Effort Estimation"
-        - "Focus: Software engineering, optimization algorithms, predictive modeling"
+        - "Key courses: Pattern Recognition (4.0/4.0), Information Retrieval Systems (4.0/4.0), Evolutionary Algorithms (4.0/4.0)"
 
 - title: Technical Skills
   type: nested_list
