@@ -9,22 +9,12 @@ url: "http://dindanovitasari.github.io" # the base hostname & protocol for your 
 # Social media and profile
 author: "Dinda Novitasari"
 author_profile: true
-social:
-  - label: "Email"
-    icon: "fas fa-fw fa-envelope-square"
-    url: "mailto:id.dindanovitasari@gmail.com"
-  - label: "GitHub"
-    icon: "fab fa-fw fa-github"
-    url: "https://github.com/dindanovitasari"
-  - label: "LinkedIn"
-    icon: "fab fa-fw fa-linkedin"
-    url: "https://www.linkedin.com/in/dindanovitasari"
-
 github_username: dindanovitasari
 linkedin_username: dindanovitasari
 scholar_userid: C_ob-6gAAAAJ
 orcid_id: 0000-0002-4813-7028
 medium_username: dindanovitasari
+research_gate_profile: Dinda_Novitasari
 
 # al-folio theme settings
 theme_color: blue
@@ -45,7 +35,7 @@ third_party_libraries:
     url:
       js: "https://cdn.jsdelivr.net/npm/promise-polyfill@8/dist/polyfill.min.js"
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true
   limit: 3
   per_page: 5
