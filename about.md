@@ -20,7 +20,7 @@ I'm always glad to talk about challenging technical problems or product-driven A
 
 *Note: Not interested in teaching-related opportunities.*
 
-See my [CV](/cv/) for experience, education, skills, and certifications.
+See my [CV](/cv/) for experience, education, skills, and certifications, and [Publications](/publications/) for my research.
 
 ## Research Interests
 
@@ -28,12 +28,6 @@ See my [CV](/cv/) for experience, education, skills, and certifications.
 - Causal inference and uplift modeling
 - Predictive modeling and ML systems in production
 - Recommender systems, information retrieval, and NLP
-
-## Publications
-
-{% for p in site.data.publications.journals %}
-- **{{ p.authors }}**. "{{ p.title }}". *{{ p.journal }}*, {{ p.year }}. {% if p.link %}[Link]({{ p.link }}){% endif %}
-{% endfor %}
 
 ## Connect with Me
 
