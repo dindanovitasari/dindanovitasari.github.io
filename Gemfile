@@ -6,5 +6,5 @@ gem 'jekyll-feed'
 gem 'jekyll-seo-tag'
 gem 'jekyll-scholar' # for bibliography support in al-folio
 gem 'jekyll-toc' # for table of contents in blog posts
-gem 'wdm', '>= 0.1.0' # for Windows file system monitoring
+gem 'wdm', '>= 0.1.0', platforms: [:windows] # for Windows file system monitoring
 
