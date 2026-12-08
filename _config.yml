@@ -28,9 +28,9 @@ enable_math: true
 third_party_libraries:
   mathjax:
     url:
-      js: "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+      js: "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"
     integrity:
-      js: "sha384-cZIZIVERgtQvF7XMLyM0m7CWzQvL5x0gf4xlC2tj5MAxjsGO20uB4W37Z9NTtIVN"
+      js: "sha384-Wuix6BuhrWbjDBs24bXrjf4ZQ5aFeFWBuKkFekO2t8xFU0iNaLQfp2K6/1Nxveei"
   polyfill:
     url:
       js: "https://cdn.jsdelivr.net/npm/promise-polyfill@8/dist/polyfill.min.js"

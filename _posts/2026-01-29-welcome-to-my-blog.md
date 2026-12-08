@@ -15,7 +15,7 @@ Eigenvalues and eigenvectors are fundamental concepts in linear algebra that oft
 
 ## What is a Matrix Transformation?
 
-Let's start with the basics. A matrix $A$ is a linear transformation that takes vectors from one space and maps them to another (or the same) space.
+Let's start with the basics. A matrix $$A$$ is a linear transformation that takes vectors from one space and maps them to another (or the same) space.
 
 $$\mathbf{v}' = A\mathbf{v}$$
 
@@ -31,22 +31,22 @@ Here's the fundamental question that leads us to eigenvalues:
 
 **Are there any special vectors that don't get rotated by the matrix—only scaled?**
 
-In other words, are there vectors $\mathbf{v}$ such that:
+In other words, are there vectors $$\mathbf{v}$$ such that:
 
 $$A\mathbf{v} = \lambda \mathbf{v}$$
 
-where $\lambda$ is just a scalar (a single number)?
+where $$\lambda$$ is just a scalar (a single number)?
 
-If such a vector exists, then $\mathbf{v}$ is called an **eigenvector** and $\lambda$ is the corresponding **eigenvalue**.
+If such a vector exists, then $$\mathbf{v}$$ is called an **eigenvector** and $$\lambda$$ is the corresponding **eigenvalue**.
 
 ## Geometric Intuition
 
-Imagine you have a transformation matrix $A$. Most vectors get rotated and stretched in complex ways. But eigenvectors are special—they only get scaled by a factor of $\lambda$:
+Imagine you have a transformation matrix $$A$$. Most vectors get rotated and stretched in complex ways. But eigenvectors are special—they only get scaled by a factor of $$\lambda$$:
 
-- If $\lambda > 1$: The eigenvector gets **stretched** in the same direction
-- If $0 < \lambda < 1$: The eigenvector gets **shrunk** in the same direction
-- If $\lambda < 0$: The eigenvector gets **reversed** and scaled
-- If $\lambda = 1$: The eigenvector **stays the same** (fixed point)
+- If $$\lambda > 1$$: The eigenvector gets **stretched** in the same direction
+- If $$0 < \lambda < 1$$: The eigenvector gets **shrunk** in the same direction
+- If $$\lambda < 0$$: The eigenvector gets **reversed** and scaled
+- If $$\lambda = 1$$: The eigenvector **stays the same** (fixed point)
 
 **Visual example:** Imagine a transformation that rotates vectors 45°. Most vectors will spin around. But if you find an eigenvector, it stays on its original line—it just gets longer or shorter!
 
@@ -58,11 +58,11 @@ $$A = \begin{bmatrix} 2 & 0 \\ 0 & 1 \end{bmatrix}$$
 
 This matrix stretches vectors horizontally by 2 and leaves vertical stretching alone.
 
-- The vector $\mathbf{v}_1 = \begin{bmatrix} 1 \\ 0 \end{bmatrix}$ (pointing right) becomes $A\mathbf{v}_1 = \begin{bmatrix} 2 \\ 0 \end{bmatrix} = 2 \mathbf{v}_1$
-  - This is an eigenvector with eigenvalue $\lambda_1 = 2$
+- The vector $$\mathbf{v}_1 = \begin{bmatrix} 1 \\ 0 \end{bmatrix}$$ (pointing right) becomes $$A\mathbf{v}_1 = \begin{bmatrix} 2 \\ 0 \end{bmatrix} = 2 \mathbf{v}_1$$
+  - This is an eigenvector with eigenvalue $$\lambda_1 = 2$$
 
-- The vector $\mathbf{v}_2 = \begin{bmatrix} 0 \\ 1 \end{bmatrix}$ (pointing up) becomes $A\mathbf{v}_2 = \begin{bmatrix} 0 \\ 1 \end{bmatrix} = 1 \cdot \mathbf{v}_2$
-  - This is an eigenvector with eigenvalue $\lambda_2 = 1$
+- The vector $$\mathbf{v}_2 = \begin{bmatrix} 0 \\ 1 \end{bmatrix}$$ (pointing up) becomes $$A\mathbf{v}_2 = \begin{bmatrix} 0 \\ 1 \end{bmatrix} = 1 \cdot \mathbf{v}_2$$
+  - This is an eigenvector with eigenvalue $$\lambda_2 = 1$$
 
 ## Why Should You Care?
 
@@ -87,13 +87,13 @@ To find eigenvalues, we solve:
 
 $$\det(A - \lambda I) = 0$$
 
-This is called the **characteristic polynomial**. The solutions $\lambda$ are the eigenvalues.
+This is called the **characteristic polynomial**. The solutions $$\lambda$$ are the eigenvalues.
 
 For our example matrix:
 
 $$\det\begin{pmatrix} 2-\lambda & 0 \\ 0 & 1-\lambda \end{pmatrix} = (2-\lambda)(1-\lambda) = 0$$
 
-So $\lambda_1 = 2$ and $\lambda_2 = 1$.
+So $$\lambda_1 = 2$$ and $$\lambda_2 = 1$$.
 
 ## Key Takeaways
 
