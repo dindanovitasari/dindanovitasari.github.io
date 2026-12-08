@@ -1,4 +1,9 @@
 journals:
+  - title: "Role of Comprehensive Income in Predicting Bankruptcy"
+    authors: "A. Rahmi, H.-Y. Lu, D. Liang, D. Novitasari, C.-F. Tsai"
+    journal: "Computational Economics"
+    year: 2022
+    link: "https://link.springer.com/article/10.1007/s10614-022-10328-5"
   - title: "Hybridizing PSO with SA for Optimizing SVR Applied to Software Effort Estimation"
     authors: "D. Novitasari, I. Cholissodin, W. F. Mahmudy"
     journal: "TELKOMNIKA"
