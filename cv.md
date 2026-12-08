@@ -4,13 +4,12 @@ title: Curriculum Vitae
 permalink: /cv/
 nav: true
 nav_order: 2
-cv_pdf: cv.pdf
-description: "Full Curriculum Vitae — Machine Learning Engineer & Data Scientist"
+description: "Full Curriculum Vitae — Data Scientist"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cv-print.css' | relative_url }}">
 
-Machine Learning Engineer | East Java, Indonesia
+Data Scientist | Jakarta, Indonesia
 
 **Email:** id.dindanovitasari@gmail.com
 **LinkedIn:** [linkedin.com/in/dindanovitasari](https://www.linkedin.com/in/dindanovitasari)

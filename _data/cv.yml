@@ -1,43 +1,39 @@
 - title: Professional Summary
   type: text
   contents: |
-    Applied machine learning practitioner with 6+ years of experience building and deploying ML models in industry. Specialized in natural language processing, information retrieval, and recommender systems. Proven track record of productionizing models, designing scalable data pipelines, and delivering measurable business impact.
+    Data Scientist with more than 5 years of experience turning research and messy data into production machine learning and agentic AI, in telecommunications and recruitment. Focused on predictive systems, causal inference, and reliable, ethical AI.
 
 - title: Experience
   type: time_table
   contents:
-    - title: Data Scientist
-      institution: Telkomsel, Digital Prodigy Team
-      year: 2023 – Present
+    - title: Data Scientist, Core Telco
+      institution: Telkomsel
+      year: Jul 2023 – Present
       description:
-        - Lead productionization of 20+ ML models across multiple business use cases targeting millions of users monthly
-        - Improved ML pipeline efficiency, reducing processing time from days to hours
-        - Built propensity and segmentation models driving ARPU uplift and revenue growth
-        - Developed automated data pipelines for campaign tracking and monitoring
-        - Advised stakeholders and business units on ML implementation strategies
-        - Collaborate with external consultant teams to deploy scalable solutions
+        - Built a multi-agent system over MCP, with code-verified guardrails, to explain KPI swings and pinpoint target segments
+        - Built a GenAI radar that turns competitor noise into roadmap input
+        - Found an underserved high-value subscriber segment and launched a targeted product for it from scratch
+        - Own ML lifecycles end to end, run large-scale A/B tests, and build uplift models for dynamic pricing and retention
+        - Engineer distributed Spark/Hive pipelines and feature stores
+        - Advise the team on modeling standards and best practices
 
     - title: Machine Learning Engineer
-      institution: Telkomsel, Digital Prodigy Team
-      year: 2020 – 2023
+      institution: Telkomsel
+      year: Nov 2020 – Jul 2023
       description:
-        - Designed and productionized ML models and data pipelines
-        - Improved existing machine learning pipeline efficiency
-        - Improved report availability through dashboard automation
-        - Built propensity models driving business impact
-        - Performed customer value analysis and segmentation for marketing initiatives
-        - Built automated campaign tracking data pipelines for monitoring
+        - Developed and deployed machine learning models, including a high-AUC propensity model, that grew ARPU and gross revenue
+        - Cut a critical ML pipeline's execution time from days to hours
+        - Built automated data pipelines for campaign tracking and helped automate team dashboards
+        - Supported the Marketing and Network directorates with segmentation, value analysis, and prescriptive modelling
 
     - title: Machine Learning Engineer
       institution: A Job Thing
-      year: 2018 – 2020
+      year: Sep 2018 – Nov 2020
       description:
-        - Built content-based recommender systems using Doc2Vec and TF-IDF, achieving 30% improvement in recommendation relevancy
-        - Designed and implemented data pipelines from MySQL to Elasticsearch using Logstash, handling 100K+ daily events
-        - Developed personalized recommendation engine using hybrid algorithms combining collaborative and content-based filtering
-        - Optimized search relevancy and query performance on Elasticsearch indexes with 1M+ documents
-        - Built analytics dashboards with Dash for real-time monitoring of system performance
-        - Implemented multi-language tag recommender using POS-tag based linguistic features
+        - Built content-based (Doc2Vec, TF-IDF) and hybrid recommendation engines
+        - Built Elasticsearch data pipelines and improved search speed and relevancy
+        - Developed a multi-language tag recommender, a marketing classification engine, and a content quality diagnostic system
+        - Supervised a junior engineer and interviewed candidates
 
 - title: Education
   type: time_table
@@ -62,38 +58,25 @@
 - title: Technical Skills
   type: nested_list
   contents:
-    - title: Machine Learning & Data Science
+    - title: GenAI & Agents
       items:
-        - Statistical analysis, supervised/unsupervised learning, classification, clustering, anomaly detection
-        - Model evaluation, hyperparameter optimization, cross-validation, feature engineering
-
-    - title: Programming Languages
+        - OpenAI, Amazon Bedrock, MCP
+    - title: Machine Learning
       items:
-        - Python (primary language - pandas, scikit-learn, TensorFlow, Keras)
-        - MATLAB, SQL, basic Java
-
-    - title: Data Engineering
+        - Python, scikit-learn, XGBoost, uplift and causal modeling
+    - title: Data & MLOps
       items:
-        - Web scraping, ETL pipeline design, data warehousing
-        - SQL/NoSQL - MySQL, Firebase, Hive
-        - Big data - Hadoop, Spark (Scala, PySpark)
-
-    - title: Tools & Libraries
+        - SQL, PySpark, Hive, SageMaker, Kubeflow, Elyra, MLflow, Kedro, Docker, Jenkins
+    - title: Search & Databases
       items:
-        - "ML: Pandas, scikit-learn, NLTK, spaCy, Gensim, XGBoost"
-        - "Search & Indexing: Elasticsearch, Logstash, Kibana"
-        - "Web Frameworks: Flask, Django basics"
-        - "Task Queue: Celery, Redis"
-        - "Orchestration: Kedro"
-
-    - title: Cloud & Infrastructure
-      items:
-        - AWS EC2, basic deployment and scaling
-        - Docker fundamentals
+        - Elasticsearch, Logstash, MySQL, PostgreSQL
 
 - title: Certifications
   type: list
   contents:
+    - McKinsey.org Forward Program, McKinsey & Company (2026)
+    - AWS Certified AI Practitioner, Amazon Web Services
+    - Model Thinking, University of Michigan (2024)
     - IBM Certified Database Associate – DB2 9 Fundamentals (2014)
     - IBM Certified Solution Designer – Object Oriented Analysis and Design, vUML 2 (2014)
     - IC3 Digital Literacy Certification (2012)
