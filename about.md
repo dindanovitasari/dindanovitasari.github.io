@@ -16,10 +16,6 @@ I turn research papers, messy data, and business problems into production machin
 
 My focus is predictive systems, causal inference, and reliable, ethical AI that connects academic research with real-world scale. I am a professional member of the Association for Computing Machinery (ACM).
 
-I'm always glad to talk about challenging technical problems or product-driven AI roles.
-
-*Note: Not interested in teaching-related opportunities.*
-
 See my [CV](/cv/) for experience, education, skills, and certifications, and [Publications](/publications/) for my research.
 
 ## Research Interests
