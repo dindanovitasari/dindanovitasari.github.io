@@ -1,3 +1,7 @@
 _site/
 .sass-cache/
 .jekyll-cache/
+vendor/
+.bundle/
+.jekyll-metadata
+*LinkedIn*.pdf
