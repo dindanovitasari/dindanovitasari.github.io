@@ -20,29 +20,7 @@ I'm always glad to talk about challenging technical problems or product-driven A
 
 *Note: Not interested in teaching-related opportunities.*
 
-## Professional Journey
-
-**Data Scientist, Core Telco, Telkomsel** (Jul 2023 – Present)
-
-- Built a multi-agent system over MCP, with code-verified guardrails, to explain KPI swings and pinpoint target segments, plus a GenAI radar that turns competitor noise into roadmap input
-- Found an underserved high-value subscriber segment and launched a targeted product for it from scratch
-- Own ML lifecycles end to end, run large-scale A/B tests, and build uplift models for dynamic pricing and retention
-- Engineer distributed Spark/Hive pipelines and feature stores
-- Advise the team on modeling standards and best practices
-
-**Machine Learning Engineer, Telkomsel** (Nov 2020 – Jul 2023)
-
-- Developed and deployed machine learning models, including a high-AUC propensity model, that grew ARPU and gross revenue
-- Cut a critical ML pipeline's execution time from days to hours
-- Built automated data pipelines for campaign tracking and helped automate team dashboards
-- Supported the Marketing and Network directorates with segmentation, value analysis, and prescriptive modelling
-
-**Machine Learning Engineer, A Job Thing** (Sep 2018 – Nov 2020)
-
-- Built content-based (Doc2Vec, TF-IDF) and hybrid recommendation engines
-- Built Elasticsearch data pipelines and improved search speed and relevancy
-- Developed a multi-language tag recommender, a marketing classification engine, and a content quality diagnostic system
-- Supervised a junior engineer and interviewed candidates
+See my [CV](/cv/) for experience, education, skills, and certifications.
 
 ## Research Interests
 
@@ -50,40 +28,6 @@ I'm always glad to talk about challenging technical problems or product-driven A
 - Causal inference and uplift modeling
 - Predictive modeling and ML systems in production
 - Recommender systems, information retrieval, and NLP
-
-## Technical Stack
-
-**GenAI & Agents:** OpenAI, Amazon Bedrock, MCP
-
-**Machine Learning:** Python, scikit-learn, XGBoost, uplift and causal modeling
-
-**Data & MLOps:** SQL, PySpark, Hive, SageMaker, Kubeflow, Elyra, MLflow, Kedro, Docker, Jenkins
-
-**Search & Databases:** Elasticsearch, Logstash, MySQL, PostgreSQL
-
-## Education
-
-**M.S. Computer Science and Information Engineering**
-National Central University, Taiwan (2016–2018)
-- GPA: 3.88/4.00
-- Advisor: Prof. Deron Liang
-- Thesis: "The Role of Comprehensive Income and Accrual in Predicting Bankruptcy"
-- Key Courses: Machine Learning (96/100), Data Mining on Biological Data (91/100), Introduction to Data Science (90/100), Intelligent Surveillance (84/100)
-
-**B.S. Informatics**
-Brawijaya University, Indonesia (2011–2015)
-- GPA: 3.56/4.00
-- Thesis: "Optimization of Support Vector Regression with Particle Swarm Optimization for Software Effort Estimation"
-- Key Courses: Pattern Recognition (4.0/4.0), Information Retrieval Systems (4.0/4.0), Evolutionary Algorithms (4.0/4.0)
-
-## Certifications
-
-- McKinsey.org Forward Program, McKinsey & Company (2026)
-- AWS Certified AI Practitioner, Amazon Web Services
-- Model Thinking, University of Michigan (2024)
-- IBM Certified Database Associate – DB2 9 Fundamentals
-- IBM Certified Solution Designer – Object Oriented Analysis and Design, vUML 2
-- IC3 Digital Literacy Certification
 
 ## Publications
 
